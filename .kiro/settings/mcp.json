@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "prasarana-transit": {
+      "command": "/Users/meetme/Desktop/AGI/KiroFolder/Prasarana/prasarana-mcp/.venv/bin/python3",
+      "args": [
+        "/Users/meetme/Desktop/AGI/KiroFolder/Prasarana/prasarana-mcp/server.py"
+      ],
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
